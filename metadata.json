@@ -1,0 +1,5 @@
+{
+  "name": "OmniSearch Engine",
+  "description": "A modern search engine web application that allows users to query multiple search providers like DuckDuckGo and Serper, offering a clean and efficient interface for finding information on the web.",
+  "requestFramePermissions": []
+}
